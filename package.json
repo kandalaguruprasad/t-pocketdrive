@@ -1,0 +1,39 @@
+{
+  "name": "my-cloud-drive",
+  "productName": "My Cloud Drive",
+  "version": "1.0.0",
+  "description": "Encrypted personal file storage in your own Telegram account",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "dist/main.cjs",
+  "scripts": {
+    "setup": "npm install && node node_modules/electron/install.js",
+    "get-tools": "node get-tools.mjs",
+    "build": "node build.mjs",
+    "start": "node build.mjs && electron .",
+    "demo": "node build.mjs && electron . --demo",
+    "install-app": "node install.mjs",
+    "pack": "node install.mjs --pack",
+    "remove-app": "node install.mjs --remove",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --test-timeout=60000 --test-force-exit \"test/*.test.ts\""
+  },
+  "dependencies": {
+    "@fuman/node": "^0.0.24",
+    "@mtcute/core": "^0.32.9",
+    "@mtcute/wasm": "^0.32.9",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "electron": "^45.8.3",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  }
+}
