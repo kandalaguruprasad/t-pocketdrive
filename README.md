@@ -31,7 +31,7 @@ It shows up in File Explorer as drive `T:`. There is no server in between.
 
 </div>
 
-![The app window with files and folders](docs/files.png)
+![The app window with files and folders](docs/app-files.png)
 
 ## Price and storage
 
@@ -60,7 +60,7 @@ An external hard disk has to be carried, connected and not lost. Cloud storage b
 
 | Picture previews | Folder backup |
 |---|---|
-| ![Picture previews in a photo folder](docs/photos.png) | ![The backup page with three folders](docs/backup.png) |
+| ![Picture previews in a photo folder](docs/app-photos.png) | ![The backup page with three folders](docs/app-backup.png) |
 
 <sub>The app pictures were taken in practice mode, with example files.</sub>
 
