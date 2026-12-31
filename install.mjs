@@ -78,7 +78,7 @@ if (process.argv.includes('--links')) {
 } else if (process.argv.includes('--remove')) {
   const old = await free(target, NAME)
   if (old) fs.rmSync(old, { recursive: true, force: true })
-  if (!test) ps(`${LINKS} | ? { Test-Path $_ } | Remove-Item; Remove-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run' -Name ${quote(NAME)} -ErrorAction SilentlyContinue`)
+  if (!test) ps(`${LINKS} | ? { Test-Path $_ } | Remove-Item; Remove-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run' -Name ${quote(NAME)} -ErrorAction SilentlyContinue; exit 0`)
   console.log(`${NAME} was removed. Your files are still in Telegram.`)
 } else {
   // Everything is prepared next to the old version, which is only replaced at the very end.
@@ -89,8 +89,8 @@ if (process.argv.includes('--links')) {
   for (const dir of old) if (dir) fs.rmSync(dir, { recursive: true, force: true })
   if (!test) {
     links()
-    // The app makes its own startup entry when it starts.
-    ps(`${linksOf(OLD_NAME)} | ? { Test-Path $_ } | Remove-Item; Remove-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run' -Name ${quote(OLD_NAME)} -ErrorAction SilentlyContinue`)
+    // The app makes its own startup entry when it starts. "exit 0": nothing left to remove is not an error.
+    ps(`${linksOf(OLD_NAME)} | ? { Test-Path $_ } | Remove-Item; Remove-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run' -Name ${quote(OLD_NAME)} -ErrorAction SilentlyContinue; exit 0`)
     console.log(`${NAME} is installed, with an icon on the desktop and in the Start menu.`)
   } else console.log('installed to ' + target)
 }

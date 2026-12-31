@@ -1,7 +1,7 @@
 {
   "name": "t-pocketdrive",
   "productName": "T-PocketDrive",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Encrypted personal file storage in your own Telegram account",
   "license": "MIT",
   "private": true,
