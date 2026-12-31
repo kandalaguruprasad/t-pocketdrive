@@ -20,6 +20,17 @@ It shows up in File Explorer as drive `T:`. There is no server in between.
 
 </div>
 
+<div align="center">
+
+**On the PC, it sits next to the normal disk:**
+
+<img src="docs/explorer.png" alt="File Explorer with the C: disk, and T-PocketDrive as drive T:"><br>
+<sub>Illustration with example content</sub>
+
+**And it has its own window:**
+
+</div>
+
 ![The app window with files and folders](docs/files.png)
 
 ## Price and storage
