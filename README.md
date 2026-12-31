@@ -60,7 +60,9 @@ An external hard disk has to be carried, connected and not lost. Cloud storage b
 
 | Picture previews | Folder backup |
 |---|---|
-| ![Picture previews in dark mode](docs/photos-dark.png) | ![The backup page](docs/backup.png) |
+| ![Picture previews in a photo folder](docs/photos.png) | ![The backup page with three folders](docs/backup.png) |
+
+<sub>The app pictures were taken in practice mode, with example files.</sub>
 
 ## How it works
 
