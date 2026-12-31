@@ -7,16 +7,31 @@
 **An encrypted cloud drive for Windows that lives in your own Telegram account.**<br>
 It shows up in File Explorer as drive `T:`. There is no server in between.
 
+### 100% free · Unlimited storage
+
+![Price: free](https://img.shields.io/badge/price-free-2ea44f)
+![Storage: unlimited](https://img.shields.io/badge/storage-unlimited-2ea44f)
 [![Tests](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0b6b57)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Electron%20%2B%20React-3178c6)
 [![MIT licence](https://img.shields.io/badge/licence-MIT-555)](LICENSE)
 
-[Download](../../releases/latest) · [How it works](#how-it-works) · [Security](#security) · [Built with AI](#built-with-ai) · [Guide](docs/GUIDE.md)
+[Download](../../releases/latest) · [Price and storage](#price-and-storage) · [How it works](#how-it-works) · [Security](#security) · [Built with AI](#built-with-ai) · [Guide](docs/GUIDE.md)
 
 </div>
 
 ![The app window with files and folders](docs/files.png)
+
+## Price and storage
+
+| | |
+|---|---|
+| **Price** | **Free.** No subscription, no trial, no ads. A normal Telegram account is enough; Telegram Premium is not needed. |
+| **Total storage** | **Unlimited**, as offered in [Telegram's terms](https://telegram.org/tos). |
+| **Size of one file** | Telegram allows 2 GB per file. The app splits bigger files into parts and joins them again. The largest one tested so far is 10 GB. |
+| **Space on the PC** | Files stay in Telegram. Only recently used ones are kept on the PC for a while, up to about 20 GB. |
+
+The storage belongs to Telegram, which can change its rules at any time. File Explorer shows "1 PB free" for `T:` because Windows needs a number there; it is not a measured amount.
 
 ## Why
 
@@ -30,7 +45,7 @@ An external hard disk has to be carried, connected and not lost. Cloud storage b
 - **Automatic folder backup.** Choose folders, and changes are copied by themselves.
 - **Several PCs.** The same files on each, with changes from two PCs merged instead of overwritten.
 - **Recycle bin, search and picture previews**, in light and dark mode.
-- **No server, no subscription, no tracking.** The app talks directly to Telegram.
+- **No server, no tracking.** The app talks directly to Telegram.
 
 | Picture previews | Folder backup |
 |---|---|
