@@ -143,7 +143,7 @@ By hand, with a real Telegram account: a 10 GB zip was uploaded through `T:`, re
 
 ## Built with AI
 
-I am a programmer, and I built this project together with **Claude Code**, Anthropic's AI coding assistant, to get from idea to finished app faster. It shows how I use AI to build and ship a complete application.
+I'm a [Frontend Product Engineer](https://mrkgp.com). I built this project together with **Claude Code**, Anthropic's AI coding assistant, to get from idea to finished app faster. It shows how I use AI to build and ship a complete application.
 
 - **My part:** the goal and the rules (no server of its own, always on, works like the `C:` drive), the decisions along the way, trying it on a real PC with a real account, and reporting what was wrong.
 - **The AI's part:** writing the code and tests under that direction, finding causes, and explaining the options.
