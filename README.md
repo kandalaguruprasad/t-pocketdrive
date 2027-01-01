@@ -67,7 +67,7 @@ An external hard disk has to be carried, connected and not lost. Cloud storage b
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["File Explorer<br>drive T:"] --> R["rclone + WinFsp"]
   R --> H["Local helper<br>(WebDAV, this PC only)"]
   W["App window"] --> C
